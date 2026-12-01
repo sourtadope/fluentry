@@ -17,6 +17,16 @@ I did the whole thing: product decisions, the data model, backend, frontend, the
 
 > The source code is private because it contains licensed course material. This repository is the public overview — happy to walk through the code in an interview.
 
+## Research project
+
+Fluentry is also my research project for the **Scientific Research and Communication** course at Central Asian University. It studies the platform's three core features:
+
+- **RQ1 — Lesson-anchored spaced repetition:** does it improve long-term vocabulary recall compared with massed practice?
+- **RQ2 — Randomized reminders:** how do Telegram bot reminders affect on-time homework and daily practice?
+- **RQ3 — Verbatim learner-speech transcription:** how accurately does speech recognition keep learners' errors, hesitations and self-corrections, and does verbatim prompting help?
+
+→ Topic, research questions, objectives, methodology and timeline: **[docs/research](docs/research/README.md)** · [midterm proposal (PDF)](docs/research/Midterm_Proposal_Fluentry.pdf)
+
 ## What it does
 
 **For students**
@@ -41,10 +51,10 @@ I did the whole thing: product decisions, the data model, backend, frontend, the
 |---|---|
 | Backend | Python · FastAPI · aiogram 3 · SQLAlchemy 2 (async) · Alembic |
 | Frontend | React 18 · TypeScript · Vite · TanStack Query · GSAP (site) |
-| Data | PostgreSQL in production, SQLite locally · 25 migrations |
+| Data | PostgreSQL in production, SQLite locally · 27 migrations |
 | Infrastructure | Docker Compose · Caddy (HTTPS, compression) · one VPS · nightly backups sent to Telegram |
 | Integrations | Telegram Bot API and Mini Apps (signed `initData` checked on the server) · Whisper speech-to-text |
-| Quality | 133 async API tests (pytest) · Lighthouse for the site |
+| Quality | 139 automated tests (pytest) · Lighthouse for the site |
 
 About 15k lines of Python, 19k lines of TypeScript, 4.5k lines of tests.
 
